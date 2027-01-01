@@ -2,8 +2,6 @@
 
 <img src="assets/hello-blue.svg" width="520" height="40" alt="Hi, I'm Jiang Wu. Welcome to my GitHub.">
 
-<p>I study personalization in large language models, AI agents, and recommender systems.</p>
-
 <p><a href="https://jiangwu.io/">Website</a> &nbsp;·&nbsp; <a href="https://jiangwu.io/#publications">Publications</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=lbVaup8AAAAJ&amp;hl=en">Google Scholar</a> &nbsp;·&nbsp; <a href="mailto:jiangwu1225@gmail.com">Email</a></p>
 
 </div>
